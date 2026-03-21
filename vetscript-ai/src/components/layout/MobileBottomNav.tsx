@@ -38,7 +38,15 @@ export function MobileBottomNav() {
 
   return (
     <nav
-      className="mobile-bottom-nav border-t border-gray-200 bg-white dark:border-gray-700 dark:bg-gray-900 md:hidden"
+      className="border-t border-gray-200 bg-white md:hidden"
+      style={{
+        position: "fixed",
+        bottom: 0,
+        left: 0,
+        right: 0,
+        zIndex: 50,
+        paddingBottom: "env(safe-area-inset-bottom)",
+      }}
       aria-label="Mobile navigation"
     >
       <div className="flex items-center justify-around py-2">
