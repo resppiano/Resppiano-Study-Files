@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Barry Harris Tutor — Jazz Harmony for Piano</title>
+<link rel="stylesheet" href="css/styles.css" />
+<script src="https://cdn.jsdelivr.net/npm/tone@14.8.49/build/Tone.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">BH</span>
+    <div>
+      <div class="brand-title">Barry Harris Tutor</div>
+      <div class="brand-sub">Bebop scales, sixths &amp; diminished, chord movement — with classical bridges</div>
+    </div>
+  </div>
+  <div class="topbar-controls">
+    <label class="key-picker">
+      Key:
+      <select id="globalKey">
+        <option>C</option><option>Db</option><option>D</option><option>Eb</option>
+        <option>E</option><option>F</option><option>Gb</option><option>G</option>
+        <option>Ab</option><option>A</option><option>Bb</option><option>B</option>
+      </select>
+    </label>
+    <button id="randomKeyBtn" class="btn ghost">Random key</button>
+    <button id="midiConnectBtn" class="btn">Connect MIDI</button>
+    <span id="midiStatus" class="status">MIDI: not connected</span>
+  </div>
+</header>
+
+<main class="layout">
+  <nav id="lessonNav" class="sidebar" aria-label="Lessons"></nav>
+  <section id="lessonView" class="lesson-view" aria-live="polite"></section>
+</main>
+
+<footer class="piano-dock">
+  <div class="piano-controls">
+    <button id="audioStartBtn" class="btn primary">Start audio</button>
+    <span id="audioStatus" class="status">Audio: idle</span>
+    <button id="clearHighlightBtn" class="btn ghost">Clear highlights</button>
+  </div>
+  <div id="pianoContainer" class="piano-container"></div>
+</footer>
+
+<script src="js/theory.js"></script>
+<script src="js/piano.js"></script>
+<script src="js/midi.js"></script>
+<script src="js/exercises.js"></script>
+<script src="js/lessons.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
